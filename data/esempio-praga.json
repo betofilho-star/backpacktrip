@@ -1,0 +1,38 @@
+{
+  "trip": {
+    "cities": [
+      {
+        "id": "prague",
+        "city": "Praga",
+        "country": "Repubblica Ceca",
+        "status": "confirmed",
+        "arrival_date": "2026-09-13",
+        "departure_date": "2026-09-16",
+        "hotel": {
+          "name": "Hotel Example Praga",
+          "address": "Staré Město, Praga",
+          "latitude": 50.0875,
+          "longitude": 14.4213
+        },
+        "days": [
+          {
+            "date": "2026-09-13",
+            "activities": [
+              {
+                "time": "16:00",
+                "name": "Ponte Carlo",
+                "latitude": 50.0865,
+                "longitude": 14.4114,
+                "duration_minutes": 60,
+                "ticket": { "required": false, "price": 0 },
+                "transport": { "mode": "A piedi", "line": "", "from": "Hotel", "to": "Ponte Carlo" },
+                "description": "Il ponte storico più celebre di Praga, sulla Moldava.",
+                "tips": ["Visitalo all'alba per evitare la folla"]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

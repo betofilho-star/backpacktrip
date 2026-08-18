@@ -1,0 +1,3 @@
+city,country,hotel_name,hotel_address,hotel_lat,hotel_lng,date,time,name,lat,lng,address,duration_minutes,ticket_required,ticket_price,transport_mode,transport_line,transport_from,transport_to,description,tips
+Praga,Repubblica Ceca,Hotel Example Praga,Staré Město Praga,50.0875,14.4213,2026-09-13,16:00,Ponte Carlo,50.0865,14.4114,Ponte Carlo Praga,60,false,0,A piedi,,Hotel,Ponte Carlo,Il ponte storico più celebre di Praga,Visitalo all'alba per evitare la folla
+Praga,Repubblica Ceca,Hotel Example Praga,Staré Město Praga,50.0875,14.4213,2026-09-14,09:30,Castello di Praga,50.0909,14.4016,Hradčany Praga,150,true,15,Tram,22,Malostranská,Pražský hrad,Il complesso di castelli più grande al mondo,Compra i biglietti online in anticipo

@@ -3,7 +3,7 @@
 // I dati del viaggio vivono in IndexedDB (vedi js/db.js), non qui:
 // questo service worker si occupa solo dei file statici dell'app.
 // =========================================================================
-const CACHE_NAME = "etc-shell-v2";
+const CACHE_NAME = "etc-shell-v3";
 const APP_SHELL = [
   "./",
   "./index.html",
